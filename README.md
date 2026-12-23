@@ -1,5 +1,7 @@
 # pi-flex-footer
 
+[简体中文](README.zh.md)
+
 Show the active model in Pi's interactive footer. On wide terminals, the model shares a line with usage stats. When space is tight, usage stats and the model label wrap onto additional lines without dropping fields.
 
 ## Install

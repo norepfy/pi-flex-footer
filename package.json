@@ -1,12 +1,12 @@
 {
-  "name": "pi-flex-footer",
+  "name": "pi-footer",
   "private": true,
   "version": "0.1.1",
   "description": "Show the active model in Pi's footer and adapt the layout to the terminal width.",
   "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/norepfy/pi-flex-footer.git"
+    "url": "git+https://github.com/norepfy/pi-footer.git"
   },
   "keywords": ["pi-package"],
   "files": ["extensions"],

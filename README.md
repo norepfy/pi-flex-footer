@@ -1,4 +1,4 @@
-# pi-flex-footer
+# pi-footer
 
 [简体中文](README.zh.md)
 
@@ -7,11 +7,11 @@ Show the active model in Pi's interactive footer. On wide terminals, the model s
 ## Install
 
 ```sh
-pi install --local git:github.com/norepfy/pi-flex-footer
+pi install --local git:github.com/norepfy/pi-footer
 ```
 
-Omit `--local` to install for the current user. To uninstall, run `pi remove --local git:github.com/norepfy/pi-flex-footer` with the same scope.
+Omit `--local` to install for the current user. To uninstall, run `pi remove --local git:github.com/norepfy/pi-footer` with the same scope.
 
-For local development, install a trusted checkout instead: `pi install --local /absolute/path/to/pi-flex-footer`. Keep the checkout available.
+For local development, install a trusted checkout instead: `pi install --local /absolute/path/to/pi-footer`. Keep the checkout available.
 
 Restart Pi or run `/reload`. The footer activates automatically. Resize the terminal to see the layout change.

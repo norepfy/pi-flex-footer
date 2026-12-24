@@ -1,4 +1,4 @@
-# pi-flex-footer
+# pi-footer
 
 [English](README.md)
 
@@ -7,11 +7,11 @@
 ## 安装
 
 ```sh
-pi install --local git:github.com/norepfy/pi-flex-footer
+pi install --local git:github.com/norepfy/pi-footer
 ```
 
-去掉 `--local` 即为用户级安装。卸载时使用相同范围执行 `pi remove --local git:github.com/norepfy/pi-flex-footer`。
+去掉 `--local` 即为用户级安装。卸载时使用相同范围执行 `pi remove --local git:github.com/norepfy/pi-footer`。
 
-本地开发时可改为安装可信的本地工作树：`pi install --local /absolute/path/to/pi-flex-footer`（需保留该目录）。
+本地开发时可改为安装可信的本地工作树：`pi install --local /absolute/path/to/pi-footer`（需保留该目录）。
 
 重启 Pi 或运行 `/reload`，底栏会自动生效。调整终端宽度即可看到自适应布局。

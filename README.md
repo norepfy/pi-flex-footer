@@ -13,11 +13,13 @@ Keep the active model visible in Pi's interactive footer—single line with usag
 ## Install
 
 ```sh
-pi install --local git:github.com/norepfy/pi-footer
+pi install --local npm:pi-buff-footer
 ```
+
+Or from Git: `pi install --local git:github.com/norepfy/pi-footer`. Use one source (`pibuff` uses Git); before switching, remove the old source in its original scope first.
 
 Restart Pi or run `/reload`; the footer activates automatically. Resize the terminal to see the layout adapt.
 
 - **User-wide install:** omit `--local`.
-- **Uninstall:** run `pi remove --local git:github.com/norepfy/pi-footer` with the same scope.
+- **Uninstall:** run `pi remove --local npm:pi-buff-footer` (or `pi remove --local git:github.com/norepfy/pi-footer` for Git) with the same scope.
 - **Local development:** install a trusted checkout with `pi install --local /absolute/path/to/pi-footer` and keep that directory in place.

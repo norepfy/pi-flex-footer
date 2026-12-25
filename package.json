@@ -1,6 +1,5 @@
 {
-  "name": "pi-footer",
-  "private": true,
+  "name": "pi-buff-footer",
   "version": "0.1.1",
   "description": "Show the active model in Pi's footer and adapt the layout to the terminal width.",
   "license": "SEE LICENSE IN LICENSE",
@@ -11,6 +10,7 @@
   "keywords": ["pi-package"],
   "files": ["extensions", "assets", "README.zh.md"],
   "pi": {
+    "image": "https://raw.githubusercontent.com/norepfy/pi-buff/cf74a90a539a19be178462eb4ffbb2b61cd3116f/assets/pi-footer.png",
     "extensions": ["./extensions/index.ts"]
   },
   "peerDependencies": {

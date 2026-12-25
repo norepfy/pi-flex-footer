@@ -9,7 +9,7 @@
     "url": "git+https://github.com/norepfy/pi-footer.git"
   },
   "keywords": ["pi-package"],
-  "files": ["extensions"],
+  "files": ["extensions", "assets", "README.zh.md"],
   "pi": {
     "extensions": ["./extensions/index.ts"]
   },

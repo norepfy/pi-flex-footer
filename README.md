@@ -1,8 +1,14 @@
-# pi-footer
+<p align="center">
+  <a href="https://github.com/norepfy/pi-buff"><img src="assets/pi-footer.svg" width="96" height="96" alt="pi-footer"></a>
+</p>
 
-[简体中文](README.zh.md)
+<h1 align="center">pi-footer</h1>
 
-Show the active model in Pi's interactive footer. On wide terminals, the model shares a line with usage stats. When space is tight, usage stats and the model label wrap onto additional lines without dropping fields.
+<p align="center">
+  <a href="README.zh.md">简体中文</a> · <a href="https://github.com/norepfy/pi-buff">pi-buff</a>
+</p>
+
+Keep the active model visible in Pi's interactive footer—single line with usage stats when wide, automatically wrapping without dropping fields when narrow.
 
 ## Install
 
@@ -10,8 +16,8 @@ Show the active model in Pi's interactive footer. On wide terminals, the model s
 pi install --local git:github.com/norepfy/pi-footer
 ```
 
-Omit `--local` to install for the current user. To uninstall, run `pi remove --local git:github.com/norepfy/pi-footer` with the same scope.
+Restart Pi or run `/reload`; the footer activates automatically. Resize the terminal to see the layout adapt.
 
-For local development, install a trusted checkout instead: `pi install --local /absolute/path/to/pi-footer`. Keep the checkout available.
-
-Restart Pi or run `/reload`. The footer activates automatically. Resize the terminal to see the layout change.
+- **User-wide install:** omit `--local`.
+- **Uninstall:** run `pi remove --local git:github.com/norepfy/pi-footer` with the same scope.
+- **Local development:** install a trusted checkout with `pi install --local /absolute/path/to/pi-footer` and keep that directory in place.
